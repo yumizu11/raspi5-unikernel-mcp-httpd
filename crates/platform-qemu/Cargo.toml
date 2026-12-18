@@ -1,0 +1,19 @@
+[package]
+name = "platform-qemu"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[features]
+boot-selftest = []
+
+[dependencies]
+kernel-os = { path = "../kernel-os" }
+server-core = { path = "../server-core" }
+smoltcp = { version = "0.12", default-features = false, features = [
+    "alloc",
+    "medium-ethernet",
+    "proto-ipv4",
+    "socket-tcp",
+    "socket-udp",
+] }

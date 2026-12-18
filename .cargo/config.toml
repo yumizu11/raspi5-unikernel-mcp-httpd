@@ -1,0 +1,7 @@
+[alias]
+xtask = "run --package xtask --"
+
+[target.aarch64-unknown-none]
+rustflags = [
+    "-C", "target-feature=+aes,+sha2",
+]

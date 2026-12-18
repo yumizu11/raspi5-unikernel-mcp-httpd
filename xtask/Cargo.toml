@@ -1,0 +1,19 @@
+[package]
+name = "xtask"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1.0"
+clap = { version = "4.5", features = ["derive"] }
+rcgen = "0.13"
+sha2 = "0.10"
+serde_json = "1.0"
+rand = "0.8"
+fatfs = "0.3"
+rustls = { version = "0.23", default-features = false, features = ["std", "tls12"] }
+rustls-pki-types = "1.10"
+rustls-rustcrypto = { version = "0.0.2-alpha", default-features = false, features = ["alloc"] }
+webpki-roots = { version = "0.26", optional = true }
+server-core = { path = "../crates/server-core" }
